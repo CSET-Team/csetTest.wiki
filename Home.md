@@ -1,3 +1,3 @@
 Welcome to the csetTest wiki!
 
-![CSET logo](\\vdi-fs-01\ProfileUnity\whitmj\Downloads\CSET User Guide Graphic (2).jpg)
+![CSET Logo](https://cset.inl.gov/SiteAssets/cset.png)
